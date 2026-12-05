@@ -1,5 +1,5 @@
 {
-  "name": "Ghost 6 Publishing Platform (MySQL, Caddy)",
+  "name": "Ghost Publishing Platform (MySQL, Caddy)",
   "description": "Blogs, newsletters and paid memberships with Ghost 6, MySQL 8 and Caddy.",
   "category": "CMS",
   "tags": [
@@ -246,5 +246,6 @@
       }
     }
   },
-  "buckets": []
+  "buckets": [],
+  "idSeed": "Ghost 6 Publishing Platform (MySQL, Caddy)"
 }

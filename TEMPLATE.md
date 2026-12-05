@@ -1,10 +1,10 @@
-# Ghost 6 Publishing Platform (MySQL, Caddy): Railway template spec
+# Ghost Publishing Platform (MySQL, Caddy): Railway template spec
 
 ## Listing
 
 | Field | Value |
 |---|---|
-| Name | **Ghost 6 Publishing Platform (MySQL, Caddy)** |
+| Name | **Ghost Publishing Platform (MySQL, Caddy)** |
 | Description | Blogs, newsletters and paid memberships with Ghost 6, MySQL 8 and Caddy. (72 chars) |
 | Category | CMS |
 | Tags | ghost, blog, newsletter, publishing, membership, cms, mysql, activitypub |
